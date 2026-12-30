@@ -7,7 +7,7 @@
       "version": "1.0",
       "description": "接入网易云音乐，支持扫码、短信与网页登录、曲库与歌单管理、搜索、首页推荐、每日推荐、私人漫游、心动模式、排行榜与歌单广场。按登录账号权限支持标准至 Hi-Res、高清臻音、沉浸环绕声及超清母带播放，并提供逐字歌词与翻译、评论、听歌排行、云盘管理与听歌记录上报。",
       "author": "Cyanic",
-      "url": "https://raw.githubusercontent.com/AuqarX/cyanic-plugins/main/plugins/netease.codaplugin",
+      "url": "https://raw.githubusercontent.com/AuqarX/cyanic-plugins/main/plugins/netease.cyanicplugin",
       "sha256": "7f76a47c5378a4b54947a5bc1842f8eb44f1af70cbe902a267d55b56d929944a",
       "channel": "stable",
       "tag": "正式版"
@@ -16,10 +16,10 @@
       "id": "qq",
       "name": "QQ 音乐",
       "version": "1.0",
-      "description": "接入 QQ 音乐，支持 QQ 与微信扫码、短信及网页登录、曲库与歌单管理、搜索、首页推荐、每日 30 首、猜你喜欢、雷达电台、排行榜、歌单分类、新碟与歌手浏览。按登录账号权限支持标准至 Hi-Res、臻品音质、臻品全景声及臻品母带播放，并提供歌词与翻译、评论、听歌排行与微云音乐。",
+      "description": "接入 QQ 音乐，支持 QQ 与微信扫码、短信及网页登录、曲库与歌单管理、搜索、首页推荐、每日 30 首、猜你喜欢、雷达电台、排行榜、歌单分类、新碟与歌手浏览。按登录账号权限支持标准至 Hi-Res、臻品音质、臻品全景声及臻品母带播放，并提供歌词与翻译、评论、听歌排行与微云音乐。可提供听歌时长上报。",
       "author": "Cyanic",
-      "url": "https://raw.githubusercontent.com/AuqarX/cyanic-plugins/main/plugins/qq.codaplugin",
-      "sha256": "7ecd74877c4544ada7b78fb4b84bc2c1497036961a1d8b08e12186814d819a68",
+      "url": "https://raw.githubusercontent.com/AuqarX/cyanic-plugins/main/plugins/qq.cyanicplugin",
+      "sha256": "53a59c6c54e12166cf95691e1ae23a45e780556dee90a1c933290ef9faf3790b",
       "channel": "stable",
       "tag": "正式版"
     }
