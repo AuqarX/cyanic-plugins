@@ -30,7 +30,7 @@
       "description": "接入汽水音乐完整平台，支持扫码与短信登录、曲库与歌单管理、搜索、首页推荐、电台、排行榜与发现浏览。按登录账号权限支持标准至 Hi-Res 及全景声播放，并提供逐字歌词、评论与听歌时长上报。听歌时长上报需填真机指纹（device_id/iid，由 PC 官方客户端抓包获取）才可能计入官方总时长；未填时插件自注册设备号上报，可能不入账。协议参考 guowenye/qishui-api（MIT）、libresoda（AGPL-3.0）与 SodaM 的公开签名服务。",
       "author": "Cyanic",
       "url": "https://raw.githubusercontent.com/AuqarX/cyanic-plugins/main/plugins/qishui.cyanicplugin",
-      "sha256": "6e4713567cffecb061380d13649bd24e5422f76c63b49f7b94644e729656025f",
+      "sha256": "4a1c73d4d6eae429967ece41173b70f49be165e63ccd03d5967cca42e0e67c58",
       "channel": "stable",
       "tag": "正式版"
     }
